@@ -1,0 +1,30 @@
+# File Commander Requirements
+# Core dependencies for the unified file management application
+
+# Image processing
+Pillow>=9.0.0
+
+# System utilities
+psutil>=5.8.0
+
+# Web interface dependencies
+Flask>=2.3.0
+Flask-SocketIO>=5.3.0
+python-socketio>=5.8.0
+
+# Build tools
+pyinstaller>=5.0.0
+
+# Optional: For enhanced file operations
+# pathlib2>=2.3.0  # Already included in Python 3.4+
+# typing-extensions>=4.0.0  # Already included in Python 3.8+
+
+# Development dependencies (optional)
+# pytest>=6.0.0
+# black>=22.0.0
+# flake8>=4.0.0
+
+
+
+
+
